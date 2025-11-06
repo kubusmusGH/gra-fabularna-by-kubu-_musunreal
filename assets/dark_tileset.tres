@@ -1,0 +1,13 @@
+[gd_resource type="TileSet" load_steps=2 format=3 uid="uid://b1v2a3x4y5z6"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_12345"]
+texture = ExtResource("res://assets/tiles.svg")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_12345")
